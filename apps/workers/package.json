@@ -1,0 +1,15 @@
+{
+  "name": "@ad/worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=../../.env src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test ../../tests/*.test.ts",
+    "backtest": "tsx --env-file=../../.env src/backtest.ts"
+  },
+  "dependencies": {},
+  "devDependencies": { "@types/node": "^22.0.0", "tsx": "^4.19.0", "typescript": "^5.6.0" }
+}
