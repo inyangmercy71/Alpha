@@ -1,0 +1,9 @@
+services:
+  worker:
+    build: .
+    env_file: .env
+    environment: { DATA_DIR: /data }
+    ports: ["8787:8787"]
+    volumes: [worker-data:/data]   # persistent: risk state, trades, intents survive restarts
+    restart: unless-stopped
+volumes: { worker-data: {} }

@@ -1,0 +1,14 @@
+{
+  "name": "alpha-decay-ai",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:worker": "npm -w apps/worker run dev",
+    "dev:dashboard": "npm -w apps/dashboard run dev",
+    "build": "npm -w apps/worker run build && npm -w apps/dashboard run build",
+    "typecheck": "npm -w apps/worker run typecheck && npm -w apps/dashboard run typecheck",
+    "test": "npm -w apps/worker run test",
+    "backtest": "npm -w apps/worker run backtest --"
+  }
+}
